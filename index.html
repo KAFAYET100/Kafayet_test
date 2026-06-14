@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kafa’s Vector - Procedural stock-ready designs</title>
+  
+  <!-- Premium Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="./index.css">
+
+  <!-- Confetti script -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- Boot Preact App directly in-browser using modern native ES Modules -->
+  <script type="module">
+    import { h, render } from 'https://esm.sh/preact';
+    import App from './src/App.js';
+    
+    // Clear loading placeholder
+    const rootEl = document.getElementById('root');
+    rootEl.innerHTML = '';
+    
+    // Render
+    render(h(App), rootEl);
+  </script>
+</body>
+</html>
